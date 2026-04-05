@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.villageindiya.co.uk)",
+      "Bash(open /Users/himanshuvasani/Documents/Rushit-website/index.html)"
+    ]
+  }
+}
